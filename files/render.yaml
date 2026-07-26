@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: cf-solver-api
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: starter
+    healthCheckPath: /health
